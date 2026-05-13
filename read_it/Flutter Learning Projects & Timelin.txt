@@ -1,0 +1,100 @@
+**Flutter Learning Projects & Timeline**
+
+---
+
+**🔐 Beginner Projects**
+Estimated Time: \~2 weeks (2-3 hrs/day)
+
+1. **To-Do List App**
+
+   * Learn: ListView, TextField, Buttons, Shared Preferences
+   * Time: 2 days
+
+2. **Weather App (API Integration)**
+
+   * Learn: HTTP requests, JSON parsing, async UI updates
+   * Time: 3–4 days
+
+3. **Calculator App**
+
+   * Learn: Basic UI, button interaction, math logic
+   * Time: 1–2 days
+
+4. **Notes App**
+
+   * Learn: SQLite, CRUD operations, local storage
+   * Time: 4–5 days
+
+---
+
+**⚙️ Intermediate Projects**
+Estimated Time: \~1 month
+
+5. **Expense Tracker App**
+
+   * Learn: Charts (fl\_chart), data filtering, Hive/SQLite
+   * Time: 5–6 days
+
+6. **Recipe App with Search**
+
+   * Learn: GridView, API, search/filter
+   * Time: 5–6 days
+
+7. **E-commerce Product Listing App**
+
+   * Learn: Pagination, product cards, cart dummy
+   * Time: 1 week
+
+8. **Chat App (Firebase)**
+
+   * Learn: Firebase Auth, Firestore, real-time updates
+   * Time: 1–1.5 weeks
+
+---
+
+**🚀 Advanced Projects**
+Estimated Time: \~2 months
+
+9. **Social Media App Clone**
+
+   * Learn: Firebase, Bloc/Riverpod, uploads, interactions
+   * Time: 2 weeks
+
+10. **Crypto Tracker with Live Prices**
+
+    * Learn: WebSocket, API streams, custom UI
+    * Time: 1 week
+
+11. **Task Manager with Calendar & Notifications**
+
+    * Learn: Calendar widgets, notifications
+    * Time: 1 week
+
+12. **AI Chatbot App with OpenAI API**
+
+    * Learn: API calls, chat UI, error handling
+    * Time: 1.5 weeks
+
+---
+
+**🔐 Blockchain + Flutter Projects**
+Estimated Time: \~3–4 weeks
+
+13. **NFT Viewer App**
+
+    * Learn: flutter\_web3, MetaMask, token display
+    * Time: 1 week
+
+14. **Decentralized Voting DApp (eVOTe)**
+
+    * Learn: Smart contracts, wallet login, secure UI
+    * Time: 2–3 weeks
+
+---
+
+**⏳ Total Time Estimate**
+
+* Part-time (2–3 hrs/day): **3–4 months**
+* Full-time (6–8 hrs/day): **1.5–2 months**
+
+---

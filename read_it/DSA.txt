@@ -1,0 +1,113 @@
+DSA*
+
+
+1) Introduction
+2) Introduction to DSA
+3) Why Learn DSA?
+4) Prerequisites
+5) Python Lists
+6) Sorting Algorithms
+7) Sorting
+8) Bubble Sort
+9) Selection Sort
+10) Insertion Sort
+11) Merge Sort
+12) Quick Sort
+13) Counting Sort
+14) Search Algorithms
+15) Search Algorithms
+16) Linear Search
+17) Binary Search
+18) Linked List
+19) Linked List Operations
+20) Examples: Linked List
+21) Circular Linked List
+22) Introduction to Circular Linked List
+23) Circular Linked List Operations
+24) Examples: Circular Linked List
+25) Doubly Linked List
+26) Introduction to Doubly Linked List
+27) Doubly Linked List Operations
+28) Examples: Doubly Linked List
+29) Stacks and Queue
+30) Stack
+31) Queue
+32) Drawbacks of Linear Queues
+33) Circular Queue
+34) Double Ended Queue (Deque)
+35) Hashing
+36) Introduction to Hashing
+37) Hashing Techniques
+38) Hash Collision
+39) Hash Collision Resolution
+40) Hash Functions
+41) Hashmap
+42) Additional Topics
+43) String Matching Algorithms
+44) Brute Force Method
+45) Rabin-Karp String Matching Algorithm
+46) Knuth-Morris-Pratt (KMP) Algorithm
+47) Tree Data Structure
+48) Non-linear Data Structure
+49) Tree Data Structure
+50) Implementation of Trees
+51) Tree Traversal
+52) Binary Tree
+53) Introduction to Binary Trees
+54) Properties of Binary Trees
+55) Implementation of Binary Trees
+56) Traversal of Binary Tree
+57) Types of Binary Trees
+58) Example: Huffman Coding
+59) Example: Binary Search Tree
+60) Heaps
+61) Array Representation of Binary Tree
+62) Introduction to Heaps
+63) Heap Operations
+64) Heapify
+65) Heap Sort
+66) Heap as a Priority Queue
+67) Graph Data Structure
+68) Graph Data Structure
+69) Graph Terminologies
+70) Adjacency Matrix
+71) Adjacency List
+72) Graph Traversal With DFS Algorithm
+73) BFS Algorithm
+74) Relationships in a Graph
+75) Graph Connectivity
+76) Touring a Graph
+77) Graph Comparisons and Special Properties
+78) Types of Graph
+79) Graph Based Algorithms
+80) Topological Sorting
+81) Dijkstra's Algorithm
+82) Bellman Ford's Algorithm
+83) Ford Fulkerson Algorithm
+84) Spanning Trees
+85) Kruskal's Algorithm
+86) Prim's Algorithm
+87) Greedy Algorithms
+88) Introduction to Greedy Algorithms
+89) The Classroom Scheduling Problem
+90) Coin Change Problem
+91) The Fractional Knapsack Problem
+92) 0-1 Knapsack Problem
+93) Sorting (II)
+94) Additional Sorting Techniques
+95) Bucket Sort
+96) Radix Sort
+97) Shell Sort
+98) Balanced Trees
+99) Introduction to Balanced Trees
+100) AVL Trees
+101) Red-Black Trees
+102) B/B+ Trees
+103) B-Trees
+104) B-Tree Operations
+105) B+ Trees
+106) Operations in B+ Trees
+107) Dynamic Programming
+108) Introduction to Dynamic Programming
+109) Fibonacci Series Using Dynamic Programming
+110) The 0-1 Knapsack Problem

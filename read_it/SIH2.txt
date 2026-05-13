@@ -1,0 +1,1 @@
+Background: In order to avoid using the banking system, the criminals also transfers the defrauded money in crypto currency. Challenges: Unable to find Beneficiary details of crypto transactions, and by whom this amount was used, that information is not traceable. Expected Solution: Create a mechanism to record peer to peer crypto transaction by crypto exchanges.

@@ -1,0 +1,7 @@
+{
+  "user_id": "john_doe",
+  "title": "AI-Powered Career Path Finder",
+  "description": "A web app that analyzes a student's skills, interests, and local job market trends using AI, then recommends personalized career paths and connects them to relevant mentors and internships.",
+  "target_market": "High school and college students, educational counselors",
+  "industry": "EdTech, AI, Career Guidance"
+}

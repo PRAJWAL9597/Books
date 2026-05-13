@@ -1,0 +1,143 @@
+for google :=
+
+C++ 
+java
+python
+go
+JavaScript
+
+for Microsoft :=
+C++ 
+java 
+JavaScript
+C#
+F#
+
+
+important ONE's are :=
+C++
+java
+JavaScript 
+python
+
+DSA in python
+
+Skills :=
+
+Natural language understanding
+Neural networks
+Computer vision
+Machine learning
+Deep learning
+Algorithmic foundations of optimization
+Data science
+Data mining
+
+
+                                                       =:C++ topics to cover := 
+
+
+                       Object-oriented programming: Understand the basics of OOP, including classes, inheritance, and polymorphism.
+
+                       Data structures and algorithms: Be able to implement common data structures like linked lists, trees, and graphs, and understand sorting and searching algorithms.
+
+                       Command-line skills: Familiarity with Linux and Windows command-line operations can be very helpful.
+
+                       Source code control: Knowledge of version control systems like Git is often essential.
+
+                       Language Specifics:
+
+                       Memory management: Understand stack and heap allocation, pointers, and references.
+
+                       Function passing: Know how to pass variables and structures into functions.
+ 
+                       Advanced features: Get comfortable with virtual methods, destructors, operator overloading, and templates.
+
+                       Standard library and Boost: Gain proficiency in using the STL and the Boost libraries.
+
+
+
+                                                        =:Python topics to cover := 
+
+
+
+         Core Python: Understand the basic language constructs like variables, data types, control flow, functions, and data structures.
+
+         Web Frameworks: Familiarity with frameworks such as Django, Flask, or Bottle is beneficial for web development roles.
+
+         Debugging Skills: Ability to troubleshoot and resolve issues in your code is crucial.
+
+         Database Management: Knowledge of database interactions, SQL, and ORM tools.
+
+         Version Control: Proficiency with tools like Git for tracking changes in your code.
+
+         Problem-Solving Skills: The ability to think logically and solve programming challenges.
+
+         Specialization Skills: Depending on your interest, skills in data analysis, machine learning, automation, or other specialized fields can be valuable
+
+
+
+
+                                                          =:Java topics to cover := 
+
+
+
+         Understanding the Java Ecosystem: Familiarity with the Java Virtual Machine (JVM), Java Runtime Environment (JRE), and Java Developer Kit (JDK) is crucial.
+
+         Object-Oriented Programming Concepts: Mastery of OOP principles, including classes, inheritance, encapsulation, and polymorphism.
+
+         Core Java Skills: Proficiency in Java syntax, collections, streams, multithreading, and synchronization.
+
+         Design and Architectural Patterns: Knowledge of different design patterns and the ability to write reusable Java libraries.
+
+         Java Concurrency Patterns: Understanding of concurrency patterns in Java for developing efficient, multi-threaded applications.
+
+         Front-End Skills: For full-stack Java developers, skills in HTML, CSS, JavaScript, and TypeScript are valuable.
+
+         Frameworks and Tools: Experience with popular Java frameworks like Spring and Hibernate, as well as build tools like Maven and Gradle.
+
+         Database Management: Ability to work with SQL and NoSQL databases, and knowledge of API creation.
+
+         Version Control: Proficiency in using Git and GitHub for source code management.
+
+         Android Development: For mobile application development, skills in Java/Kotlin and understanding of Android SDK are beneficial.
+
+         Data Structures and Algorithms: Strong analytical skills to solve problems using appropriate data structures and algorithms.
+
+         Continuous Learning: The tech industry is always evolving, so a commitment to continuous learning and staying updated with the latest Java trends is important.
+
+
+
+                                                        
+                                                            =:Go topics to cover :=
+
+
+
+         Learn the Basics of Go:Start by understanding the language and its syntax. You can install Go and teach yourself, or take an online course to guide your learning.
+Key topics to cover include filenames, keywords, identifiers, operators, types, functions, constants, pointers, structures, methods, maps, arrays, slices, and error handling.
+         
+         Master Go Libraries and Tools:Familiarize yourself with Go libraries and other tools commonly used in development.
+Explore the Go CLI interface and learn about error handling, goroutines, channels, buffers, panic, defer, and recovery.
+         Learn Testing with Go: Understand how to write effective tests for your Go code. Testing is crucial for maintaining code quality and reliability.
+
+         Understand Go Patterns: Dive into Go design patterns. These patterns help you write efficient, maintainable, and scalable code.
+Explore common patterns like singleton, factory, observer, and decorator 
+
+
+
+
+                                                             =:C# topics to cover := 
+
+
+
+
+
+          C# Language Proficiency: Background in Software Development: A solid foundation in software development using the C# language is crucial. C# is a multi-paradigm language that supports various programming styles and is widely used for building Windows applications, web services, and more.
+
+          Object-Oriented Programming (OO): C# is an object-oriented language, so understanding object-oriented concepts (such as classes, inheritance, and encapsulation) is essential.
+
+          Demonstrating Experience: Personal Projects: Even if you don’t use C# in your day job, you can demonstrate your experience by working on personal projects. Contributing to open-source projects on platforms like GitHub is a great way to showcase your skills. 
+
+          Passion and Initiative: Employers value candidates who show initiative. Spend time on open-source projects, contribute to coding communities, and build your own projects to demonstrate your passion for coding1.
+
+
